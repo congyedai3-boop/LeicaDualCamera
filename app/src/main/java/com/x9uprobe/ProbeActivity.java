@@ -1,5 +1,3 @@
-Java
-
 package com.x9uprobe;
 
 import android.Manifest;
