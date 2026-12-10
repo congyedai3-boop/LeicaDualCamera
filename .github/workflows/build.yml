@@ -35,7 +35,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: LeicaDualCamera-debug
+          name: LeicaDualCamera-debug-${{ github.run_id }}
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
 
