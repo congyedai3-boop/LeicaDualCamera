@@ -2,7 +2,7 @@ YAML
 
 name: Build LeicaDualCamera APK
 
-on:
+'on':
   workflow_dispatch:
   push:
     branches:
